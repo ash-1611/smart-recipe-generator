@@ -52,7 +52,7 @@ Or use:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/smart-recipe-generator.git
+git clone https://github.com/ash-1611/smart-recipe-generator.git
 cd smart-recipe-generator
 ```
 
